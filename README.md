@@ -1,9 +1,9 @@
 # 2D and Above-Critical 3D φ⁴ Theories with Any Linear Term and Symmetric 3D Ising Have One Lightest Particle
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-25)  
+**Version:** `v2` (2026-12-26)  
 **Permanent record:** https://mathpreprints.org/SXPCR.CKWKG  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25627788  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25670440  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25627787
 
 ## Abstract
@@ -12,9 +12,11 @@ We prove that the lightest particle of the φ⁴ quantum field theory is unique.
 
 ## Contents
 
-- `paper/phi4_ising_unique_lightest_particle_v1.pdf`: the paper (v1, 46 pages).
-- `paper/phi4_ising_unique_lightest_particle_v1.tex`: its LaTeX source.
+- `paper/phi4_ising_unique_lightest_particle_v2.pdf`: the paper (v2, 46 pages).
+- `paper/phi4_ising_unique_lightest_particle_v2.tex`: its LaTeX source.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
@@ -25,7 +27,7 @@ We prove that the lightest particle of the φ⁴ quantum field theory is unique.
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-25 11:40:22 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981555** (`2026-12-25 13:26:39 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-25 11:40:22 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981555** (`2026-12-25 13:26:39 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
